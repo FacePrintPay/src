@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/src",
+  "stack": [
+    ".md(3)",
+    ".json(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 src | Constellation-25",
+  "file_count": 16,
+  "gh_pages_url": "https://faceprintpay.github.io/src/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Kre8tive-Konceptz/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform_salvage_1779151043/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform_salvage_1779151043/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/VeRseD_Ai/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/VeRseD_Ai/contributing.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/VeRseD_Ai/implementation.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/VeRseD_Ai/reports/dashboard.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/camel-search-maths/README.md"
+  ],
+  "synced_at": "2026-12-21T21:25:47.508816"
+}
